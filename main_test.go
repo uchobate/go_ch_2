@@ -16,6 +16,7 @@ func TestGenerateRandomElements(t *testing.T) {
 			if v <= 0 {
 				t.Fatalf("size=%d: найдено неположительное число %d", size, v)
 			}
+		}
 	}
 }
 
